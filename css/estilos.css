@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+header{
+    z-index: 1;
+    position: fixed;
+}
+
+
+nav {
+    background-color: #18222d;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(12px, 2vw, 40px);
+    list-style: none;
+}
+
+li{
+    font-size: clamp(0.75rem, 4vw, 1.5rem);
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    transition: 0.4s;
+}
+
+a:hover {
+    color: #D4A85A;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-decoration-color: #D4A85A;
+}
+
+.inicio {
+    width: 100%;
+    position: relative;
+}
+
+.inicio img{
+    width: 100%;
+    object-position: center;
+}
+
+.inicio_tex{
+    position: absolute;
+    z-index: 0;
+    padding: 0 1%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.titulo {
+    color: white;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-style: oblique;
+}
+
+.titulo span{
+    color: #D4A85A;
+}
+
+.subtitulo {
+    color: white;
+    font-size: clamp(0.75rem, 4vw, 1.5rem);
+}
+@media (max-width: 600px) {
+    .titulo {
+        font-size: 1rem;
+    }
+
+    .subtitulo {
+        font-size: 0,65rem;
+    }
+    
+    .inicio img{
+    object-fit: fill
+    }
+    
+}
+
+body{
+    background-color: #1E2A38;
+}
+.indroducao{
+    display: flex;
+    align-items: center;
+}
+
+.indroducao article{
+    flex-direction: column;  
+    padding: 2rem;
+}
+
+.img_oc{
+    width: 25%;
+    transform: rotate(-7deg);
+    margin-left: 4%;
+}
+.titulo2 {
+    margin-top: 2%;
+    color: #D4A85A;
+    font-size: clamp(2.5rem, 4vw, 5rem);
+}
+
+.tex{
+    color: white;
+    font-size: clamp(1rem, 4vw, 2rem);
+    padding-right: 10px;
+}
+
+
+@media (max-width: 600px) {
+    .tex {
+        font-size: 0.8rem;
+    }
+}
+
+.tempo {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.tempo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.timeline {
+    position: relative;
+    width: 100%;
+    min-height: 600px;
+}
+
+.item {
+    position: absolute;
+    width: 40%;
+}
+
+.passado_titulo {
+    left: 17%;
+    top: 15%;
+    text-align: justify;
+    color: #D4A85A;
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+.passado_texto {
+    right: 6%;
+    top: 11%;
+    text-align: justify;
+    color: white;
+    max-width: 30%;
+    font-size: clamp(0.6rem, 2vw, 1.2rem);
+}
+
+
+.presente_texto {
+    right: 63%;
+    top: 42%;
+    text-align: justify;
+    color: white;
+    max-width: 30%;
+    font-size: clamp(0.6rem, 2vw, 1.2rem);
+}
+
+.presente_titulo {
+    right: 2%;
+    top: 47%;
+    text-align: justify;
+    color: #D4A85A;
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+.futuro_titulo{
+    left: 20%;
+    top: 79%;
+    text-align: justify;
+    color: #D4A85A;
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+.futuro_texto{
+    right: 6%;
+    top: 77%;
+    text-align: justify;
+    color: white;
+    max-width: 30%;
+    font-size: clamp(0.6rem, 2vw, 1.2rem);
+}
+
+@media (max-width: 600px) {
+    .passado_titulo {
+        font-size: 1.2rem;
+    }
+    .passado_texto{
+        top: 5%;
+        font-size: 0.55rem;
+    }
+
+    .presente_texto{
+        font-size: 0.6rem;
+    }
+
+    .presente_titulo{
+        top: 44%;
+        font-size: 1.2rem;
+    }
+
+    .futuro_titulo{
+        font-size: 1.2rem;
+        top: 75%;
+    }
+
+    .futuro_texto{
+        top: 70%;
+        font-size: 0.6rem;
+    }
+}
+.centralizar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contato{
+    display: flex;
+    justify-content: center;
+    color: #D4A85A;
+    font-size: clamp(2rem, 4vw, 4rem);
+
+}
+
+.formulario{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    min-width: 400px;
+    max-width: 900px;
+}
+
+.formulario input{
+    border-radius: 4px;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.formulario input[type="email"]{
+    flex-basis: 100%;
+}
+
+.formulario textarea{
+    border-radius: 4px;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100px;
+    resize: none;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.formulario button{
+    width: 100%;
+    height: 48px;
+    border-radius: 4px;
+    background-color: #D4A85A;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    background-color: #ab8749;
+    padding: 20px;
+}
